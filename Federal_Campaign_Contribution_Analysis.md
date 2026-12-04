@@ -92,20 +92,20 @@ have contributor_id values. Of those values, only
 
 are unique. The following tables summarize the problems.
 
-<img width="629" height="243" alt="img_1" src="https://github.com/user-attachments/assets/1c87abec-45b0-481c-9bc1-a81c30f98acb" />
+<img width="629" height="243" alt="img_1" src="https://github.com/user-attachments/assets/ab8c507c-8ff4-48e3-af13-2ab2b1cfd50c" />
 
 Those numbers need to look like this:
 
-<img width="628" height="245" alt="img_2" src="https://github.com/user-attachments/assets/8603b347-6a0c-406e-a80c-85bdde835c3c" />
+<img width="628" height="245" alt="img_2" src="https://github.com/user-attachments/assets/55b371bd-0952-45df-b8da-7ea4216eb86e" />
 
 The tables show that FEC data is definitely junk for those two days, and very likely for ALL days. The FEC needs to force everyone who pays PCCM to an American political campaign, in any American jurisdiction, to use a unique contributor ID. The FEC must also update its existing data resources to include this information. The FEC never did any of this. A contributor ID number needs to work exactly like a social security number. The federal government knows how to do this, because almost every piece of government forces every American to use social security numbers. Even if a contributor makes contributions with different names and / or mailing addresses, that contributor ID number would make it easier to trace contribution behaviors and volumes over time. The existing FEC policy helped hide the known Barb(a)ra Streisand crimes. I’ll cover those crimes later on.
 The download table information also has a **'sub_id'** column. In the FEC data resources, the **'sub_id'** column data should uniquely identify each separate political campaign contribution money payment. Scroll down at [**this**](https://www.fec.gov/campaign-finance-data/contributions-individuals-file-description/) page to see that the FEC makes that exact claim. They state that in their data resources, each contribution payment has a unique **sub_id** value. Nope. Each of the 5853 September 9, 2006 payments has a **sub_id** value, so that’s good. However, only 266 of those values are unique. Each of the 299147 January 13, 2020 payments has a **sub_id** value, so that’s also good. However, only 1885 of those values are unique. The following tables show the problems.
 
-<img width="628" height="210" alt="img_3" src="https://github.com/user-attachments/assets/f6a352ae-6e5a-4b12-9d12-4d47fb66fe47" />
+<img width="628" height="210" alt="img_3" src="https://github.com/user-attachments/assets/9659731c-1fa7-4d57-b386-ea8191d716aa" />
 
 Those numbers need to look like this:
 
-<img width="631" height="214" alt="img_4" src="https://github.com/user-attachments/assets/c08f9e16-3094-4bd0-ae4b-1e7cc6584f7f" />
+<img width="631" height="214" alt="img_4" src="https://github.com/user-attachments/assets/b92e8d3b-2ac9-4d53-b1a8-579da5b45838" />
 
 Once again, total junk. Because of these problems, the existing **sub_id** information is 100% useless. Every FEC payment record needs a unique **sub_id** value. Those values, combined with unique, genuine, reliable contributor_id values, would make it straightforward to trace the payment volumes and behaviors of everyone who pays **PCCM**. Basic database mechanics would make this possible. Although each FEC payment record has a **pdf_url** value, those values point to payment image webpages. Each of those images has three payments. As a result, the pdf_url values are not unique and they won’t help Americans analyze FEC data. 
 
